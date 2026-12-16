@@ -40,7 +40,7 @@ const clock = `(() => {
 })();`;
 await send('Runtime.enable'); await send('Page.enable'); await send('Animation.enable');
 await send('Page.addScriptToEvaluateOnNewDocument', { source: clock });
-await send('Emulation.setDeviceMetricsOverride', { width: +w, height: +h, deviceScaleFactor: 1, mobile: false });
+await send('Emulation.setDeviceMetricsOverride', { width: +w, height: +h, deviceScaleFactor: +(process.env.SCALE || 1), mobile: false });
 await send('Page.navigate', { url: pathToFileURL(html).href + query });
 await sleep(2500);
 await ev('document.fonts.ready.then(() => 1)');
