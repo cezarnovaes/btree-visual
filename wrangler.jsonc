@@ -1,0 +1,12 @@
+{
+  // Visualização pública do B-tree (sem senha). Deploy: npx wrangler@4 deploy
+  "name": "cezar-btree",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./public" },
+  // A rota específica é obrigatória: sem ela o curinga *.seusiteup.com.br/* (Worker seusiteup-sites) responde antes
+  "routes": [
+    { "pattern": "btree.seusiteup.com.br", "custom_domain": true },
+    { "pattern": "btree.seusiteup.com.br/*", "zone_name": "seusiteup.com.br" }
+  ],
+  "workers_dev": false
+}
