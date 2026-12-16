@@ -13,7 +13,7 @@ It plays on its own. Every step starts with the SQL query it shows:
 
 Pages hold only 4 keys so splits happen often enough to see. At real scale, an 8 KB page holds a few hundred keys, so a million rows fit in a tree about 3 levels tall.
 
-The sliders icon in the corner opens the controls: pause, step, speed, insert or find your own numbers, and switch between English and Portuguese.
+The sliders icon in the corner opens the controls: pause the autoplay, change the speed, insert or find your own numbers, run a range scan, and switch between English and Portuguese.
 
 ## Files
 
